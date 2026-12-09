@@ -1,0 +1,38 @@
+MultiVNC Monitor — Freeware End-User License Agreement (EULA)
+Copyright (c) 2026 MultiVNC Monitor (https://multivnc.com)
+All rights reserved.
+
+1. GRANT OF LICENSE
+MultiVNC Monitor ("the Software") is distributed as freeware. You are granted a
+non-exclusive, non-transferable license to download, install, and use the
+Software free of charge for both personal and commercial/business purposes
+(including internal office, retail, lab, and server monitoring).
+
+2. RESTRICTIONS
+You may NOT:
+- Sell, rent, lease, or sublicense the Software for a fee.
+- Modify, adapt, translate, reverse engineer, decompile, or disassemble the
+  Software binaries, except to the extent expressly permitted by applicable law.
+- Redistribute modified versions or bundle the Software inside third-party
+  commercial products without prior written permission (contact: sales@multivnc.com).
+
+Unmodified copies of the original official installer or portable archive may be
+shared internally within your organization.
+
+3. THIRD-PARTY COMPONENTS
+The self-contained Windows distribution bundles portions of the Microsoft .NET 8
+Runtime, which is licensed under the MIT License (Copyright (c) .NET Foundation
+and Contributors).
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+5. CONTACT
+Support: support@multivnc.com
+Licensing & OEM inquiries: sales@multivnc.com
+Website: https://multivnc.com
